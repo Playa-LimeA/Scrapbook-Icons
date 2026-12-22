@@ -2,15 +2,15 @@
 
 [![npm version](https://img.shields.io/npm/v/scrapbook-icons?color=5752d4&label=npm)](https://www.npmjs.com/package/scrapbook-icons)
 [![license](https://img.shields.io/badge/license-MIT-83e8c5)](./LICENSE)
-[![icons](https://img.shields.io/badge/icons-233%20SVGs-ff947d)](#showcase-32-of-233)
+[![icons](https://img.shields.io/badge/icons-234%20SVGs-ff947d)](#showcase-32-of-234)
 
 **English** | [简体中文](./README.zh-CN.md)
 
-A kawaii hand-drawn scrapbook-style SVG icon library with **233 vector assets** — covering AI agents, chat & developer workflows, unofficial scrapbook model/IDE logos, stickers, washi tapes, ornaments, navigation icons, and general line icons — complete with **20+ pure-CSS micro-animations and value-driven indicators**.
+A kawaii hand-drawn scrapbook-style SVG icon library with **234 vector assets** — covering AI agents, chat & developer workflows, unofficial scrapbook model/IDE logos, stickers, washi tapes, ornaments, navigation icons, and general line icons — complete with **20+ pure-CSS micro-animations and value-driven indicators**.
 
 > Includes a zero-dependency, self-contained HTML icon picker ([`site/index.html`](./site/index.html)) that you can drop straight into any sub-path of your personal blog (e.g. `/icons/`) or embed via `<iframe>` (`?embed=1`) without needing a second domain or backend server.
 
-## Showcase (32 of 233)
+## Showcase (32 of 234)
 
 Icons marked with `⇄` support pure-CSS interactive toggle or active animations.
 
@@ -40,10 +40,13 @@ pnpm add scrapbook-icons
 
 ## Usage
 
+<img src="./assets/icons/coding/logo-npm.svg" width="32" height="32" alt="npm"> Use the unofficial npm illustration as `LogoNpmIcon` in React, look up `logo-npm` in JavaScript, or import `scrapbook-icons/svg/icons/coding/logo-npm.svg`.
+
 ### 1. React Components
 
 ```tsx
 import {
+  LogoNpmIcon,
   CopyMessageIcon,
   SpeechSynthesisIcon,
   ContextWindowIcon,
@@ -54,6 +57,7 @@ import {
 export function Example({ copied, speaking, usage }: { copied: boolean; speaking: boolean; usage: number }) {
   return (
     <>
+      <LogoNpmIcon size={24} title="npm" />
       {/* Interactive toggle or active state via `active` */}
       <CopyMessageIcon size={24} active={copied} />
       <SpeechSynthesisIcon size={24} active={speaking} speed="0.9s" />
@@ -94,11 +98,12 @@ import { icons, getIconSvg, searchIcons } from 'scrapbook-icons'
 
 const results = searchIcons('copy')
 const rawSvg = getIconSvg('copy-message')
+const npmLogo = getIconSvg('logo-npm')
 ```
 
 ## Embedding in Your Blog
 
-[`site/index.html`](./site/index.html) is a completely self-contained HTML file with all 233 SVGs embedded:
+[`site/index.html`](./site/index.html) is a completely self-contained HTML file with all 234 SVGs embedded:
 
 - **Sub-path hosting**: Copy `site/index.html` into your blog's static folder (e.g. `public/icons/index.html`) and visit `https://your-blog.com/icons/`.
 - **Inline iframe embed** (`?embed=1` hides the outer hero header & footer with a transparent background):

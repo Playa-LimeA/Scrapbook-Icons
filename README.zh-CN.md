@@ -2,15 +2,15 @@
 
 [![npm version](https://img.shields.io/npm/v/scrapbook-icons?color=5752d4&label=npm)](https://www.npmjs.com/package/scrapbook-icons)
 [![license](https://img.shields.io/badge/license-MIT-83e8c5)](./LICENSE)
-[![icons](https://img.shields.io/badge/icons-233%20SVGs-ff947d)](#精选预览32--233)
+[![icons](https://img.shields.io/badge/icons-234%20SVGs-ff947d)](#精选预览32--234)
 
 [English](./README.md) | **简体中文**
 
-一套手绘圆头描边风格的可爱手账拼贴风 SVG 图标库，收录 **233 枚**矢量图形，覆盖 **AI 助手 / 智能体、大模型厂商、AI 编程工具、手账贴纸、纸胶带、装饰点缀、导航图标与通用线标**，内置 **20+ 枚纯 CSS 微动效与数值驱动图标**。
+一套手绘圆头描边风格的可爱手账拼贴风 SVG 图标库，收录 **234 枚**矢量图形，覆盖 **AI 助手 / 智能体、大模型厂商、AI 编程工具、手账贴纸、纸胶带、装饰点缀、导航图标与通用线标**，内置 **20+ 枚纯 CSS 微动效与数值驱动图标**。
 
 > 在线预览页为单文件自包含 HTML（[site/index.html](./site/index.html)），可直接放进个人博客的任意子路径（如 `/icons/`）或通过 `<iframe>` 嵌入（支持 `?embed=1` 极简嵌入模式），无需独立域名与后端服务。
 
-## 精选预览（32 / 233）
+## 精选预览（32 / 234）
 
 带 `⇄` 标记的图标支持纯 CSS 交互切换或进行中动效。
 
@@ -22,7 +22,7 @@
 
 ## 特性
 
-- **233 枚统一手账画风**：`32 × 32` 透明画布、深靛 `#393359` 圆头描边、大面暖白浅色 + 局部明亮色块，明暗背景与 `16 / 20 / 24 / 32px` 均清晰可辨。
+- **234 枚统一手账画风**：`32 × 32` 透明画布、深靛 `#393359` 圆头描边、大面暖白浅色 + 局部明亮色块，明暗背景与 `16 / 20 / 24 / 32px` 均清晰可辨。
 - **纯 CSS 动效与数值驱动**：
   - **状态切换（`⇄`）**：明暗主题、折叠侧栏、复制消息、播放/暂停、显示/隐藏、开关电源、置顶会话、点赞/点踩、收藏心跳、场记板打板。
   - **进行中状态**：语音合成声波、语音输入收音、重新生成、沙漏等待审批、风车旋转、铃铛通知、纸飞机发送、闹钟响铃。
@@ -40,10 +40,13 @@ pnpm add scrapbook-icons
 
 ## 使用方式
 
+<img src="./assets/icons/coding/logo-npm.svg" width="32" height="32" alt="npm"> 非官方手账版 npm 图标支持 React 组件 `LogoNpmIcon`、图标 ID `logo-npm` 和 SVG 路径 `scrapbook-icons/svg/icons/coding/logo-npm.svg`。
+
 ### 1. React 组件
 
 ```tsx
 import {
+  LogoNpmIcon,
   CopyMessageIcon,
   SpeechSynthesisIcon,
   ContextWindowIcon,
@@ -54,6 +57,7 @@ import {
 export function Example({ copied, speaking, usage }: { copied: boolean; speaking: boolean; usage: number }) {
   return (
     <>
+      <LogoNpmIcon size={24} title="npm" />
       {/* 交互切换 / 进行中动效：传 active 即可 */}
       <CopyMessageIcon size={24} active={copied} />
       <SpeechSynthesisIcon size={24} active={speaking} speed="0.9s" />
@@ -94,11 +98,12 @@ import { icons, getIconSvg, searchIcons } from 'scrapbook-icons'
 
 const results = searchIcons('复制')
 const rawSvg = getIconSvg('copy-message')
+const npmLogo = getIconSvg('logo-npm')
 ```
 
 ## 嵌入个人博客
 
-运行构建后，[site/index.html](./site/index.html) 是完全自包含的单文件网页（内嵌全部 233 枚 SVG，零外链依赖）：
+运行构建后，[site/index.html](./site/index.html) 是完全自包含的单文件网页（内嵌全部 234 枚 SVG，零外链依赖）：
 
 - **方式 A（独立板块子目录）**：将 `site/index.html` 复制到博客静态目录（如 `public/icons/index.html`），访问 `https://你的域名/icons/` 即可。
 - **方式 B（页面内嵌 iframe）**：

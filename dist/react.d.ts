@@ -188,6 +188,7 @@ export declare const LogoWindsurfIcon: ScrapbookIconComponent;
 export declare const LogoGeminiCliIcon: ScrapbookIconComponent;
 export declare const LogoOpencodeIcon: ScrapbookIconComponent;
 export declare const LogoQwenCodeIcon: ScrapbookIconComponent;
+export declare const LogoNpmIcon: ScrapbookIconComponent;
 export declare const SetClapperboardTrailIcon: ScrapbookIconComponent;
 export declare const SetCheckedPaperTrailIcon: ScrapbookIconComponent;
 export declare const SetLemonSodaTrailIcon: ScrapbookIconComponent;

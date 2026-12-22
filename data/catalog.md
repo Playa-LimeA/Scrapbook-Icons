@@ -86,6 +86,7 @@ function setContextUsage(svg, percent) {
 - [Codex](https://openai.com/codex/) 把命令提示符放进蓝色云朵，云底叠一层淡紫。[Claude Code](https://claude.com/product/claude-code) 沿用终端里的像素小螃蟹 Clawd，保留方眼和四条短腿。
 - [Cursor](https://cursor.com/brand) 用三块紫色切面衬出奶白指针。[TRAE](https://www.trae.ai/) 用薄荷绿框和两颗菱形，保留左下角缺口。
 - [GitHub Copilot](https://github.com/primer/octicons/blob/main/icons/copilot-24.svg) 参考导航图标，给护目镜加浅蓝镜片和两道反光。[Antigravity](https://antigravity.google/) 把彩色拱形拆成四块平涂色，留出下方的弧线。
+- [npm](https://www.npmjs.com/package/scrapbook-icons) 保留横向红色字牌和白色小写字母，用深靛描边和金色四芒星装饰右上角。
 
 ## 来源与更新
 
@@ -256,6 +257,7 @@ function setContextUsage(svg, percent) {
 | [Gemini CLI](../assets/icons/coding/logo-gemini-cli.svg) | AI 编程工具 | Google 谷歌 终端 命令行 编程助手 CLI coding |
 | [OpenCode](../assets/icons/coding/logo-opencode.svg) | AI 编程工具 | 开源编程助手 终端 代码智能体 CLI coding |
 | [Qwen Code](../assets/icons/coding/logo-qwen-code.svg) | AI 编程工具 | 通义千问 千问编程 阿里巴巴 终端 代码智能体 CLI coding |
+| [npm](../assets/icons/coding/logo-npm.svg) | AI 编程工具 | Node.js JavaScript 包管理器 依赖 安装命令 软件包 注册表 发布 package manager registry install coding |
 | [爱心场记板 · 轨迹](../assets/icons/sets/clapperboard-trail.svg) | 封面组合 | 屋顶电影院 四楼首映 打板 电影 开拍 片场 导演 视频 场记牌 影视 clap movie 虚线 封面 按钮 开始阅读 双星 场记板 电影板 |
 | [勾选文件 · 轨迹](../assets/icons/sets/checked-paper-trail.svg) | 封面组合 | 惊天外包大案 公寓独家 文档 审核 通过 任务 完成 清单 外包 订单 委托 稿纸 document check 虚线 封面 按钮 开始阅读 双星 文件夹 打勾 对勾 |
 | [柠檬汽水 · 轨迹](../assets/icons/sets/lemon-soda-trail.svg) | 封面组合 | 夏日出逃计划！ 夏日特刊 夏日 出逃 饮料 果汁 吸管 冰饮 summer drink 虚线 封面 按钮 开始阅读 双星 |

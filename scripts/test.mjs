@@ -9,16 +9,22 @@ const require = createRequire(import.meta.url)
 
 // 1. Verify ESM core
 const esm = await import('../dist/index.mjs')
-assert.equal(esm.icons.length, 233, 'Expected 233 icons in ESM bundle')
+assert.equal(esm.icons.length, 234, 'Expected 234 icons in ESM bundle')
 assert.equal(esm.iconGroups.length, 15, 'Expected 15 groups')
 assert.ok(esm.getIconSvg('copy-message')?.includes('sb-copy'), 'copy-message SVG missing')
 assert.ok(esm.getIconSvg('logo-gitcode')?.includes('#ff6b7c'), 'logo-gitcode SVG missing')
 assert.ok(esm.getIconSvg('activity-grid')?.includes('sb-activity-grid'), 'activity-grid SVG missing')
 assert.ok(esm.searchIcons('复制').some((i) => i.id === 'copy-message'), 'searchIcons failed')
 
+const npmSvg = fs.readFileSync(path.join(ROOT, 'assets/icons/coding/logo-npm.svg'), 'utf8')
+assert.equal(esm.getIconSvg('logo-npm'), npmSvg)
+assert.equal(esm.getIcon('logo-npm').componentName, 'LogoNpmIcon')
+assert.ok(esm.searchIcons('包管理器').some((i) => i.id === 'logo-npm'))
+
 // 2. Verify CJS core
 const cjs = require('../dist/index.cjs')
-assert.equal(cjs.icons.length, 233, 'Expected 233 icons in CJS bundle')
+assert.equal(cjs.icons.length, 234, 'Expected 234 icons in CJS bundle')
+assert.equal(cjs.getIconSvg('logo-npm'), npmSvg)
 assert.equal(cjs.getIcon('speech-synthesis')?.componentName, 'SpeechSynthesisIcon')
 
 // 3. Verify React bundle exports and rendering with a lightweight React mock (no React install required)
@@ -48,6 +54,10 @@ try {
   assert.ok(reactCjs.LogoGitcodeIcon, 'LogoGitcodeIcon export missing')
   assert.ok(reactCjs.StickerClapperboardIcon, 'StickerClapperboardIcon export missing')
 
+  const npm = reactCjs.LogoNpmIcon.render({ size: 32, title: 'npm' }, null)
+  assert.equal(npm.props.style.width, '32px')
+  assert.ok(npm.props.dangerouslySetInnerHTML.__html.includes('fill-rule="evenodd"'))
+
   const rendered = reactCjs.SpeechSynthesisIcon.render({ size: 28, active: true, speed: '0.8s' }, null)
   assert.equal(rendered.type, 'span')
   assert.equal(rendered.props.style.width, '28px')
@@ -67,4 +77,8 @@ assert.ok(siteHtml.includes('Scrapbook Icons'), 'site/index.html missing title')
 assert.ok(fs.existsSync(path.join(ROOT, 'dist', 'index.d.ts')), 'dist/index.d.ts missing')
 assert.ok(fs.existsSync(path.join(ROOT, 'dist', 'react.d.ts')), 'dist/react.d.ts missing')
 
-console.log('All tests passed: 233 icons verified across ESM, CJS, React, Types, and standalone site.')
+assert.ok(siteHtml.includes('"id":"logo-npm"'))
+assert.ok(siteHtml.includes('https://www.npmjs.com/package/scrapbook-icons'))
+assert.match(fs.readFileSync(path.join(ROOT, 'dist', 'react.d.ts'), 'utf8'), /export declare const LogoNpmIcon: ScrapbookIconComponent;/)
+
+console.log('All tests passed: 234 icons verified across ESM, CJS, React, Types, and standalone site.')

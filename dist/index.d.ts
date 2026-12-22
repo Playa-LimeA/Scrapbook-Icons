@@ -155,6 +155,7 @@ export type IconName =
   "logo-gemini-cli" |
   "logo-opencode" |
   "logo-qwen-code" |
+  "logo-npm" |
   "set-clapperboard-trail" |
   "set-checked-paper-trail" |
   "set-lemon-soda-trail" |

@@ -254,6 +254,7 @@ export const LogoWindsurfIcon = /*#__PURE__*/ createScrapbookIcon(React, svgById
 export const LogoGeminiCliIcon = /*#__PURE__*/ createScrapbookIcon(React, svgById, "logo-gemini-cli", "LogoGeminiCliIcon");
 export const LogoOpencodeIcon = /*#__PURE__*/ createScrapbookIcon(React, svgById, "logo-opencode", "LogoOpencodeIcon");
 export const LogoQwenCodeIcon = /*#__PURE__*/ createScrapbookIcon(React, svgById, "logo-qwen-code", "LogoQwenCodeIcon");
+export const LogoNpmIcon = /*#__PURE__*/ createScrapbookIcon(React, svgById, "logo-npm", "LogoNpmIcon");
 export const SetClapperboardTrailIcon = /*#__PURE__*/ createScrapbookIcon(React, svgById, "set-clapperboard-trail", "SetClapperboardTrailIcon");
 export const SetCheckedPaperTrailIcon = /*#__PURE__*/ createScrapbookIcon(React, svgById, "set-checked-paper-trail", "SetCheckedPaperTrailIcon");
 export const SetLemonSodaTrailIcon = /*#__PURE__*/ createScrapbookIcon(React, svgById, "set-lemon-soda-trail", "SetLemonSodaTrailIcon");
