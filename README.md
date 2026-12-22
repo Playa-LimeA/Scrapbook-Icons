@@ -1,5 +1,9 @@
 # Scrapbook Icons
 
+[![npm version](https://img.shields.io/npm/v/scrapbook-icons?color=5752d4&label=npm)](https://www.npmjs.com/package/scrapbook-icons)
+[![license](https://img.shields.io/badge/license-MIT-83e8c5)](./LICENSE)
+[![icons](https://img.shields.io/badge/icons-233%20SVGs-ff947d)](#showcase-32-of-233)
+
 **English** | [简体中文](./README.zh-CN.md)
 
 A kawaii hand-drawn scrapbook-style SVG icon library with **233 vector assets** — covering AI agents, chat & developer workflows, unofficial scrapbook model/IDE logos, stickers, washi tapes, ornaments, navigation icons, and general line icons — complete with **20+ pure-CSS micro-animations and value-driven indicators**.

@@ -1,5 +1,9 @@
 # Scrapbook Icons · 可爱手账图标库
 
+[![npm version](https://img.shields.io/npm/v/scrapbook-icons?color=5752d4&label=npm)](https://www.npmjs.com/package/scrapbook-icons)
+[![license](https://img.shields.io/badge/license-MIT-83e8c5)](./LICENSE)
+[![icons](https://img.shields.io/badge/icons-233%20SVGs-ff947d)](#精选预览32--233)
+
 [English](./README.md) | **简体中文**
 
 一套手绘圆头描边风格的可爱手账拼贴风 SVG 图标库，收录 **233 枚**矢量图形，覆盖 **AI 助手 / 智能体、大模型厂商、AI 编程工具、手账贴纸、纸胶带、装饰点缀、导航图标与通用线标**，内置 **20+ 枚纯 CSS 微动效与数值驱动图标**。
