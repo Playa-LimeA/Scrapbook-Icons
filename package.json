@@ -47,7 +47,8 @@
     "catalog.json",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
-    "README.md"
+    "README.md",
+    "README.zh-CN.md"
   ],
   "scripts": {
     "build": "node scripts/build.mjs",

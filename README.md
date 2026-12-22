@@ -1,30 +1,42 @@
-# Scrapbook Icons · 可爱手账图标库
+# Scrapbook Icons
 
-一套手绘圆头描边风格的可爱手账拼贴风 SVG 图标库，收录 **233 枚**矢量图形，覆盖 **AI 助手 / 智能体、大模型厂商、AI 编程工具、手账贴纸、纸胶带、装饰点缀、导航图标与通用线标**，内置 **20+ 枚纯 CSS 微动效与数值驱动图标**。
+**English** | [简体中文](./README.zh-CN.md)
 
-> 在线预览页为单文件自包含 HTML（[site/index.html](./site/index.html)），可直接放进个人博客的任意子路径（如 `/icons/`）或通过 `<iframe>` 嵌入（支持 `?embed=1` 极简嵌入模式），无需独立域名与后端服务。
+A kawaii hand-drawn scrapbook-style SVG icon library with **233 vector assets** — covering AI agents, chat & developer workflows, unofficial scrapbook model/IDE logos, stickers, washi tapes, ornaments, navigation icons, and general line icons — complete with **20+ pure-CSS micro-animations and value-driven indicators**.
 
-## 特性
+> Includes a zero-dependency, self-contained HTML icon picker ([`site/index.html`](./site/index.html)) that you can drop straight into any sub-path of your personal blog (e.g. `/icons/`) or embed via `<iframe>` (`?embed=1`) without needing a second domain or backend server.
 
-- **233 枚统一手账画风**：`32 × 32` 透明画布、深靛 `#393359` 圆头描边、大面暖白浅色 + 局部明亮色块，明暗背景与 `16 / 20 / 24 / 32px` 均清晰可辨。
-- **纯 CSS 动效与数值驱动**：
-  - **状态切换（`⇄`）**：明暗主题、折叠侧栏、复制消息、播放/暂停、显示/隐藏、开关电源、置顶会话、点赞/点踩、收藏心跳、场记板打板。
-  - **进行中状态**：语音合成声波、语音输入收音、重新生成、沙漏等待审批、风车旋转、铃铛通知、纸飞机发送、闹钟响铃。
-  - **过程活动指示器**：思考过程三点跳动、加载圆环、进度圆环（`--progress`）、上下文容量水位（`--usage`）、活动九宫格、活动莫比乌斯环、活动四叶星、活动彩珠波。
-  - 全部动效均零脚本、遵守 `prefers-reduced-motion`。
-- **多形态开箱即用**：同时提供 **npm 包（ESM / CJS / React / TypeScript 类型）**、**原始 SVG 资源**与**独立单文件在线预览站**。
+## Showcase (32 of 233)
 
-## 安装
+Icons marked with `⇄` support pure-CSS interactive toggle or active animations.
+
+| <img src="./assets/icons/agent/chat/new-chat.svg" width="36" height="36" alt="new-chat"><br>`new-chat` | <img src="./assets/icons/agent/chat/copy-message.svg" width="36" height="36" alt="copy-message"><br>`copy-message` ⇄ | <img src="./assets/icons/agent/chat/branch-chat.svg" width="36" height="36" alt="branch-chat"><br>`branch-chat` | <img src="./assets/icons/agent/chat/compact-context.svg" width="36" height="36" alt="compact-context"><br>`compact-context` | <img src="./assets/icons/agent/chat/share-chat.svg" width="36" height="36" alt="share-chat"><br>`share-chat` | <img src="./assets/icons/agent/chat/like-message.svg" width="36" height="36" alt="like-message"><br>`like-message` ⇄ | <img src="./assets/icons/agent/chat/voice-input.svg" width="36" height="36" alt="voice-input"><br>`voice-input` ⇄ | <img src="./assets/icons/agent/chat/send-message.svg" width="36" height="36" alt="send-message"><br>`send-message` ⇄ |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="./assets/icons/agent/run/reasoning.svg" width="36" height="36" alt="reasoning"><br>`reasoning` | <img src="./assets/icons/agent/run/activity-grid.svg" width="36" height="36" alt="activity-grid"><br>`activity-grid` | <img src="./assets/icons/agent/run/activity-mobius.svg" width="36" height="36" alt="activity-mobius"><br>`activity-mobius` | <img src="./assets/icons/agent/run/activity-clover.svg" width="36" height="36" alt="activity-clover"><br>`activity-clover` | <img src="./assets/icons/agent/run/debug.svg" width="36" height="36" alt="debug"><br>`debug` | <img src="./assets/icons/agent/run/context-window.svg" width="36" height="36" alt="context-window"><br>`context-window` ⇄ | <img src="./assets/icons/agent/run/approval.svg" width="36" height="36" alt="approval"><br>`approval` ⇄ | <img src="./assets/icons/agent/run/generate-image.svg" width="36" height="36" alt="generate-image"><br>`generate-image` |
+| <img src="./assets/icons/agent/display/speech-synthesis.svg" width="36" height="36" alt="speech-synthesis"><br>`speech-synthesis` ⇄ | <img src="./assets/icons/agent/display/light-dark.svg" width="36" height="36" alt="light-dark"><br>`light-dark` ⇄ | <img src="./assets/icons/agent/display/shortcuts.svg" width="36" height="36" alt="shortcuts"><br>`shortcuts` | <img src="./assets/icons/agent/display/notifications.svg" width="36" height="36" alt="notifications"><br>`notifications` ⇄ | <img src="./assets/icons/agent/display/activity-animation.svg" width="36" height="36" alt="activity-animation"><br>`activity-animation` ⇄ | <img src="./assets/icons/agent/display/visibility.svg" width="36" height="36" alt="visibility"><br>`visibility` ⇄ | <img src="./assets/icons/agent/setup/api-key.svg" width="36" height="36" alt="api-key"><br>`api-key` | <img src="./assets/icons/agent/setup/mcp.svg" width="36" height="36" alt="mcp"><br>`mcp` |
+| <img src="./assets/icons/providers/logo-claude.svg" width="36" height="36" alt="logo-claude"><br>`logo-claude` | <img src="./assets/icons/providers/logo-gemini.svg" width="36" height="36" alt="logo-gemini"><br>`logo-gemini` | <img src="./assets/icons/providers/logo-ollama.svg" width="36" height="36" alt="logo-ollama"><br>`logo-ollama` | <img src="./assets/icons/providers/logo-gitcode.svg" width="36" height="36" alt="logo-gitcode"><br>`logo-gitcode` | <img src="./assets/icons/coding/logo-claude-code.svg" width="36" height="36" alt="logo-claude-code"><br>`logo-claude-code` | <img src="./assets/icons/calendar.svg" width="36" height="36" alt="calendar"><br>`calendar` | <img src="./assets/icons/stickers/iced-coffee.svg" width="36" height="38" alt="iced-coffee"><br>`iced-coffee` | <img src="./assets/icons/stickers/polaroid.svg" width="36" height="38" alt="polaroid"><br>`polaroid` |
+
+## Highlights
+
+- **Consistent Kawaii Scrapbook System**: `32 × 32` transparent artboards, deep indigo `#393359` rounded strokes, warm paper bases with bright accents, visually verified on both light and dark surfaces from `16px` to `32px`.
+- **Zero-JS Pure CSS Animations**:
+  - **Interactive Toggles (`⇄`)**: theme switch, sidebar toggle, copy-to-checkmark, play/pause, show/hide, power on/off, pin chat, like/dislike, favorite heartbeat, clapperboard clap.
+  - **Live Activity States**: speech synthesis waves, voice recording pulse, retry spinner, hourglass flip, spinning pinwheel, ringing bell, flying paper plane, vibrating alarm clock.
+  - **Process & Meter Indicators**: hopping thinking dots, loading ring, percentage `progress-ring` (`--progress`), `context-window` capacity meter (`--usage`, auto coral-red alert at `>= 85%`), 3×3 snake `activity-grid`, `activity-mobius`, `activity-clover`, and `activity-beads`.
+  - All animations respect `prefers-reduced-motion`.
+- **Flexible Distribution**: Ship as an npm package (**ESM / CJS / React / TypeScript**), import raw SVGs directly, or host the single-file interactive catalog.
+
+## Installation
 
 ```bash
 npm install scrapbook-icons
-# 或
+# or
 pnpm add scrapbook-icons
 ```
 
-## 使用方式
+## Usage
 
-### 1. React 组件
+### 1. React Components
 
 ```tsx
 import {
@@ -38,78 +50,78 @@ import {
 export function Example({ copied, speaking, usage }: { copied: boolean; speaking: boolean; usage: number }) {
   return (
     <>
-      {/* 交互切换 / 进行中动效：传 active 即可 */}
+      {/* Interactive toggle or active state via `active` */}
       <CopyMessageIcon size={24} active={copied} />
       <SpeechSynthesisIcon size={24} active={speaking} speed="0.9s" />
 
-      {/* 数值驱动图标 */}
+      {/* Value-driven meters */}
       <ContextWindowIcon size={24} usage={usage} />
       <ProgressRingIcon size={24} progress={72.5} />
 
-      {/* 按名称动态渲染（带完整 TypeScript 自动补全） */}
+      {/* Dynamic lookup with full TypeScript autocomplete */}
       <ScrapbookIcon name="logo-claude" size={24} />
     </>
   )
 }
 ```
 
-### 2. 纯 HTML / CSS / 任意框架
+### 2. Plain HTML / CSS / Any Framework
 
-直接复制源码或通过 `scrapbook-icons/svg/...` 引用静态 SVG：
+Use static `<img>` tags (even fragment hashes trigger animations or alternate states) or inline the raw SVGs:
 
 ```html
-<!-- 静态图标 -->
-<img src="./assets/icons/agent/chat/branch-chat.svg" width="24" height="24" alt="分支对话">
+<!-- Static icon -->
+<img src="./assets/icons/agent/chat/branch-chat.svg" width="24" height="24" alt="Branch chat">
 
-<!-- 外部 img 也能直接触发动效或切换第二状态 -->
-<img src="./assets/icons/agent/display/speech-synthesis.svg#sb-playing" width="24" height="24" alt="正在播放">
-<img src="./assets/icons/agent/chat/copy-message.svg#sb-copied" width="24" height="24" alt="已复制">
+<!-- Trigger animation or alternate state directly via fragment hash -->
+<img src="./assets/icons/agent/display/speech-synthesis.svg#sb-playing" width="24" height="24" alt="Speaking">
+<img src="./assets/icons/agent/chat/copy-message.svg#sb-copied" width="24" height="24" alt="Copied">
 ```
 
-内联 `<svg>` 时，可通过以下任意方式控制状态：
-- 外层按钮 `<button aria-pressed="true">`
-- 内联属性 `<svg data-active="true">`（或各图标专属属性如 `data-playing`、`data-recording`、`data-pinned`）
-- CSS 变量 `--progress`（进度圆环）、`--usage`（上下文容量）、`--speech-speed` / `--activity-speed`（调速）
+When inlining `<svg>`, control states via any of:
+- Parent button `<button aria-pressed="true">`
+- Inline attribute `<svg data-active="true">` (or icon-specific attributes like `data-playing`, `data-recording`, `data-pinned`)
+- CSS custom properties: `--progress` (`0–100`), `--usage` (`0–100`), `--speech-speed` / `--activity-speed`, `--activity-color`
 
-### 3. 读取元数据与检索
+### 3. Metadata & Search API
 
 ```ts
 import { icons, getIconSvg, searchIcons } from 'scrapbook-icons'
 
-const results = searchIcons('复制')
+const results = searchIcons('copy')
 const rawSvg = getIconSvg('copy-message')
 ```
 
-## 嵌入个人博客
+## Embedding in Your Blog
 
-运行构建后，[site/index.html](./site/index.html) 是完全自包含的单文件网页（内嵌全部 233 枚 SVG，零外链依赖）：
+[`site/index.html`](./site/index.html) is a completely self-contained HTML file with all 233 SVGs embedded:
 
-- **方式 A（独立板块子目录）**：将 `site/index.html` 复制到博客静态目录（如 `public/icons/index.html`），访问 `https://你的域名/icons/` 即可。
-- **方式 B（页面内嵌 iframe）**：
+- **Sub-path hosting**: Copy `site/index.html` into your blog's static folder (e.g. `public/icons/index.html`) and visit `https://your-blog.com/icons/`.
+- **Inline iframe embed** (`?embed=1` hides the outer hero header & footer with a transparent background):
 
 ```html
 <iframe
   src="/icons/index.html?embed=1"
   style="width:100%;height:820px;border:0;border-radius:16px"
   loading="lazy"
-  title="手账图标库"
+  title="Scrapbook Icons"
 ></iframe>
 ```
 
-## 本地开发与构建
+## Development
 
 ```bash
-# 从 assets/ 与 data/catalog.md 构建 dist/ 与 site/index.html
+# Rebuild dist/ and site/index.html from assets/ and data/catalog.md
 npm run build
 
-# 校验 ESM / CJS / React / Types / 预览站完整性
+# Verify ESM, CJS, React components, TypeScript declarations, and site bundle
 npm test
 
-# 启动本地预览服务（http://127.0.0.1:4173）
+# Start local preview server at http://127.0.0.1:4173
 npm run preview
 ```
 
-## 许可与第三方声明
+## License & Third-Party Notices
 
-- 本项目原创图标、动效、构建脚本与展示页面采用 **MIT License**（见 [LICENSE](./LICENSE)）。
-- 第三方许可、角色参考来源及非官方品牌标志免责声明详见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
+- Original scrapbook icons, animations, build scripts, and preview site are released under the **MIT License** ([LICENSE](./LICENSE)).
+- Third-party attributions (Lucide ISC license, character inspiration credit, and unofficial brand/model logo disclaimers) are documented in [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
