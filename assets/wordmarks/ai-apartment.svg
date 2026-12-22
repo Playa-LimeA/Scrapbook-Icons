@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 344 134" width="688" height="268"
+     role="img" aria-label="AI 公寓" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="apt-ai">
+      <path d="M19 92 Q33 60 55 27 Q59 21 61 29 Q68 63 72 91 M34 73 Q56 68 77 66" />
+      <path d="M112 38 L97 91" />
+    </g>
+    <g id="apt-gong">
+      <path d="M162 29 Q151 45 131 55 M182 28 Q191 43 208 50" />
+      <path d="M171 53 Q158 73 142 87 Q170 86 193 78 M183 69 L199 90" />
+    </g>
+    <g id="apt-yu">
+      <path d="M256 13 L259 19 M224 36 L225 26 Q259 23 294 24 L293 34" />
+      <path d="M236 38 L235 61 L281 59 L282 36 Z M237 49.5 L281 47.5 M259 37 L258 84" />
+      <path d="M225 95 L226 73 Q253 71 291 70 L290 95 L283 95 M240 87 L272 84 M271 81 L275 88" />
+    </g>
+  </defs>
+  <g id="apt-letters" transform="rotate(-3 166 60) translate(8 1) skewX(-7)">
+    <g id="apt-shadow" stroke="#353054" transform="translate(0 4.5)">
+      <use href="#apt-ai" stroke-width="36" />
+      <use href="#apt-gong" stroke-width="31" />
+      <use href="#apt-yu" stroke-width="24.9" />
+    </g>
+    <g id="apt-outline" stroke="#353054">
+      <use href="#apt-ai" stroke-width="36" />
+      <use href="#apt-gong" stroke-width="31" />
+      <use href="#apt-yu" stroke-width="24.9" />
+    </g>
+    <g id="apt-paper" stroke="#ffffff">
+      <use href="#apt-ai" stroke-width="31" />
+      <use href="#apt-gong" stroke-width="26" />
+      <use href="#apt-yu" stroke-width="19.9" />
+    </g>
+    <g id="apt-ink" stroke="#5955d8">
+      <use href="#apt-ai" stroke-width="19" />
+      <use href="#apt-gong" stroke-width="14" />
+      <use href="#apt-yu" stroke-width="7.9" />
+    </g>
+  </g>
+  <g id="apt-accents" stroke="#393359">
+    <path class="wink-flare" d="M121 2 Q123 20 140 22 Q123 24 118 41 Q116 25 100 22 Q116 19 121 2Z"
+          fill="#ffc452" stroke-width="3.7" />
+    <path d="M298 2 Q299 14 312 16 Q300 19 297 30 Q295 19 284 16 Q295 14 298 2Z"
+          fill="#ff8b79" stroke-width="3.5" />
+    <path d="M312 54 l13 -9 M313 68 l14 3" stroke-width="5.6" />
+  </g>
+</svg>

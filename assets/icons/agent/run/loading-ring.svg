@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+     class="sb-loading-ring" fill="none" stroke="#5752d4" stroke-width="3.6">
+  <style>
+    .sb-loading-ring { stroke: var(--ring-color, #5752d4); }
+    @media (prefers-color-scheme: dark) {
+      .sb-loading-ring { stroke: var(--ring-color, #f4f4f7); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes sb-ring-spin { to { transform: rotate(360deg); } }
+      .sb-loading-ring .sweep {
+        transform-origin: 16px 16px;
+        animation: sb-ring-spin var(--ring-speed, 1s) linear infinite;
+      }
+    }
+  </style>
+  <circle cx="16" cy="16" r="13" stroke-opacity=".14"/>
+  <g transform="rotate(-90 16 16)">
+    <circle class="sweep" cx="16" cy="16" r="13" pathLength="100"
+            stroke-dasharray="9 91" stroke-linecap="round"/>
+  </g>
+</svg>

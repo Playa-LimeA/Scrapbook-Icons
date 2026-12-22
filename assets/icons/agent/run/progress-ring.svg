@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+     class="sb-progress-ring" fill="none" stroke="#5752d4" stroke-width="3.6"
+     style="--progress:64">
+  <style>
+    .sb-progress-ring { stroke: var(--ring-color, #5752d4); }
+    @media (prefers-color-scheme: dark) {
+      .sb-progress-ring { stroke: var(--ring-color, #f4f4f7); }
+    }
+    .sb-progress-ring .sweep {
+      stroke-dashoffset: calc(100 - clamp(0, var(--progress), 100));
+      opacity: clamp(0, calc(var(--progress) * 1000), 1);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .sb-progress-ring .sweep { transition: stroke-dashoffset .36s ease-out, opacity .24s ease-out; }
+    }
+  </style>
+  <circle cx="16" cy="16" r="13" stroke-opacity=".14"/>
+  <circle class="sweep" cx="16" cy="16" r="13" pathLength="100" transform="rotate(-90 16 16)"
+          stroke-dasharray="100 101" stroke-dashoffset="36" stroke-linecap="round"/>
+</svg>

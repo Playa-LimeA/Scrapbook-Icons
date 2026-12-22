@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+     class="sb-activity-grid" fill="#5752d4">
+  <style>
+    .sb-activity-grid { fill: var(--activity-color, #5752d4); }
+    @media (prefers-color-scheme: dark) {
+      .sb-activity-grid { fill: var(--activity-color, #f4f4f7); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes sb-grid-light { from { opacity: 0; } to { opacity: 1; } }
+      .sb-activity-grid rect {
+        animation: sb-grid-light var(--activity-speed, 3.84s) infinite;
+      }
+      .sb-activity-grid .c3 { animation-timing-function: linear(0.46, 0.46, 1, 0.72, 0.46, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 1, 0.72, 0.46); }
+      .sb-activity-grid .c4 { animation-timing-function: linear(0.21, 0.21, 0.21, 1, 0.72, 0.46, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 1, 0.72, 0.46, 0.21); }
+      .sb-activity-grid .c9 { animation-timing-function: linear(0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 1, 0.72, 0.46, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21); }
+      .sb-activity-grid .c2 { animation-timing-function: linear(0.72, 1, 0.72, 0.46, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 1, 0.72); }
+      .sb-activity-grid .c5 { animation-timing-function: linear(0.21, 0.21, 0.21, 0.21, 1, 0.72, 0.46, 0.21, 0.21, 0.21, 0.21, 0.21, 1, 0.72, 0.46, 0.21, 0.21); }
+      .sb-activity-grid .c8 { animation-timing-function: linear(0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 1, 0.72, 1, 0.72, 0.46, 0.21, 0.21, 0.21, 0.21, 0.21); }
+      .sb-activity-grid .c1 { animation-timing-function: linear(1, 0.72, 0.46, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 1); }
+      .sb-activity-grid .c6 { animation-timing-function: linear(0.21, 0.21, 0.21, 0.21, 0.21, 1, 0.72, 0.46, 0.21, 0.21, 0.21, 1, 0.72, 0.46, 0.21, 0.21, 0.21); }
+      .sb-activity-grid .c7 { animation-timing-function: linear(0.21, 0.21, 0.21, 0.21, 0.21, 0.21, 1, 0.72, 0.46, 0.46, 1, 0.72, 0.46, 0.21, 0.21, 0.21, 0.21); }
+      .sb-activity-grid[data-active="false"] rect,
+      .sb-activity-grid[data-paused="true"] rect,
+      .sb-activity-grid #sb-paused:target ~ rect {
+        animation-play-state: paused;
+      }
+    }
+  </style>
+  <g id="sb-paused"/>
+  <rect class="c3" x="4" y="4" width="6" height="6" rx="1.5" opacity=".46"/>
+  <rect class="c4" x="13" y="4" width="6" height="6" rx="1.5" opacity=".21"/>
+  <rect class="c9" x="22" y="4" width="6" height="6" rx="1.5" opacity=".21"/>
+  <rect class="c2" x="4" y="13" width="6" height="6" rx="1.5" opacity=".72"/>
+  <rect class="c5" x="13" y="13" width="6" height="6" rx="1.5" opacity=".21"/>
+  <rect class="c8" x="22" y="13" width="6" height="6" rx="1.5" opacity=".21"/>
+  <rect class="c1" x="4" y="22" width="6" height="6" rx="1.5" opacity="1"/>
+  <rect class="c6" x="13" y="22" width="6" height="6" rx="1.5" opacity=".21"/>
+  <rect class="c7" x="22" y="22" width="6" height="6" rx="1.5" opacity=".21"/>
+</svg>

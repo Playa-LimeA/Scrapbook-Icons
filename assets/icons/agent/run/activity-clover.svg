@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+     class="sb-activity-clover" fill="none" stroke="#393359" stroke-width="2"
+     stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes sb-clover-spin { to { transform: rotate(360deg); } }
+      @keyframes sb-clover-breathe {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(.86); }
+      }
+      .sb-activity-clover .orbit {
+        transform-origin: 16px 16px;
+        animation: sb-clover-spin var(--activity-speed, 2.2s) linear infinite;
+      }
+      .sb-activity-clover .petals {
+        transform-origin: 16px 16px;
+        animation: sb-clover-breathe calc(var(--activity-speed, 2.2s) * .5) ease-in-out infinite;
+      }
+      .sb-activity-clover[data-active="false"] .orbit,
+      .sb-activity-clover[data-active="false"] .petals,
+      .sb-activity-clover[data-paused="true"] .orbit,
+      .sb-activity-clover[data-paused="true"] .petals,
+      .sb-activity-clover #sb-paused:target ~ .orbit,
+      .sb-activity-clover #sb-paused:target ~ .orbit .petals {
+        animation-play-state: paused;
+      }
+    }
+  </style>
+  <g id="sb-paused"/>
+  <g class="orbit">
+    <g class="petals">
+      <circle cx="16" cy="8.5" r="4.5" fill="#b9a8ff"/>
+      <circle cx="23.5" cy="16" r="4.5" fill="#83e8c5"/>
+      <circle cx="16" cy="23.5" r="4.5" fill="#ffd561"/>
+      <circle cx="8.5" cy="16" r="4.5" fill="#ff947d"/>
+    </g>
+  </g>
+</svg>

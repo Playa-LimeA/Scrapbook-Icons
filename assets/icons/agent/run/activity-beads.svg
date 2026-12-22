@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+     class="sb-activity-beads" fill="none" stroke="#393359" stroke-width="2"
+     stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes sb-bead-hop {
+        0%, 60%, 100% { transform: translateY(0); }
+        30% { transform: translateY(-4.5px); }
+      }
+      .sb-activity-beads .b1 { animation: sb-bead-hop var(--activity-speed, 1.2s) ease-in-out infinite; }
+      .sb-activity-beads .b2 { animation: sb-bead-hop var(--activity-speed, 1.2s) ease-in-out calc(var(--activity-speed, 1.2s) * .16) infinite; }
+      .sb-activity-beads .b3 { animation: sb-bead-hop var(--activity-speed, 1.2s) ease-in-out calc(var(--activity-speed, 1.2s) * .32) infinite; }
+      .sb-activity-beads[data-active="false"] circle,
+      .sb-activity-beads[data-paused="true"] circle,
+      .sb-activity-beads #sb-paused:target ~ circle {
+        animation-play-state: paused;
+      }
+    }
+  </style>
+  <g id="sb-paused"/>
+  <circle class="b1" cx="6.2" cy="17.8" r="3.8" fill="#b9a8ff"/>
+  <circle class="b2" cx="16" cy="17.8" r="3.8" fill="#83e8c5"/>
+  <circle class="b3" cx="25.8" cy="17.8" r="3.8" fill="#ff947d"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" class="sb-sidebar"
+     fill="none" stroke="#393359" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .sb-sidebar .switch { display: none; cursor: pointer; }
+    .sb-sidebar:root .to-right { display: inline; }
+    .sb-sidebar:root #sb-right:target ~ .to-right { display: none; }
+    .sb-sidebar:root #sb-right:target ~ .to-left { display: inline; }
+    .sb-sidebar .chevron { transform-origin: 20.5px 16px; }
+    .sb-sidebar #sb-right:target ~ .chevron,
+    [aria-pressed="true"] > .sb-sidebar .chevron { transform: scaleX(-1); }
+    @media (prefers-reduced-motion: no-preference) {
+      .sb-sidebar .chevron { transition: transform .26s cubic-bezier(.3,.05,.2,1); }
+    }
+  </style>
+  <g id="sb-left"/>
+  <g id="sb-right"/>
+  <g class="panel">
+    <rect x="3" y="5" width="26" height="22" rx="4" fill="#fffaf0"/>
+    <path d="M7 5h6v22H7q-4 0-4-4V9q0-4 4-4Z" fill="#ac9bf5"/>
+    <path d="M7 11h2" stroke="white" stroke-width="1.9"/>
+  </g>
+  <g class="chevron">
+    <path d="m22.75 12-4.5 4 4.5 4" stroke-width="2.65"/>
+  </g>
+  <a class="switch to-right" href="#sb-right" aria-label="切换为向右箭头">
+    <rect width="32" height="32" fill="transparent" stroke="none"/>
+  </a>
+  <a class="switch to-left" href="#sb-left" aria-label="切换为向左箭头">
+    <rect width="32" height="32" fill="transparent" stroke="none"/>
+  </a>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" class="sb-context"
+     fill="none" stroke="#393359" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"
+     style="--usage:78">
+  <style>
+    .sb-context .switch { display: none; cursor: pointer; }
+    .sb-context:root .to-full { display: inline; }
+    .sb-context:root #sb-full:target ~ .to-full { display: none; }
+    .sb-context:root #sb-full:target ~ .to-idle { display: inline; }
+    .sb-context .b1 {
+      stroke-dashoffset: calc(100 - clamp(0, var(--usage, 78) * 3, 100));
+      opacity: clamp(0, calc(var(--usage, 78) * 100), 1);
+    }
+    .sb-context .b2 {
+      stroke-dashoffset: calc(100 - clamp(0, (var(--usage, 78) - 33.33) * 3, 100));
+      opacity: clamp(0, calc((var(--usage, 78) - 33.33) * 100), 1);
+    }
+    .sb-context .b3 {
+      stroke-dashoffset: calc(100 - clamp(0, (var(--usage, 78) - 66.66) * 3, 100));
+      opacity: clamp(0, calc((var(--usage, 78) - 66.66) * 100), 1);
+    }
+    .sb-context .alert {
+      opacity: clamp(0, calc((var(--usage, 78) - 84) * 100), 1);
+      transform-origin: 16px 11.9px;
+    }
+    .sb-context #sb-full:target ~ .bars .b1,
+    .sb-context #sb-full:target ~ .bars .b2,
+    .sb-context #sb-full:target ~ .bars .b3,
+    .sb-context[data-active="true"] .bars path,
+    [aria-pressed="true"] > .sb-context .bars path {
+      stroke-dashoffset: 0;
+      opacity: 1;
+    }
+    .sb-context #sb-full:target ~ .alert,
+    .sb-context[data-active="true"] .alert,
+    [aria-pressed="true"] > .sb-context .alert {
+      opacity: 1;
+    }
+    @keyframes sb-context-pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .48; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .sb-context .bars path { transition: stroke-dashoffset .35s ease-out, opacity .2s ease-out; }
+      .sb-context .alert { transition: opacity .24s ease; }
+      .sb-context #sb-full:target ~ .alert,
+      .sb-context[data-active="true"] .alert,
+      [aria-pressed="true"] > .sb-context .alert {
+        animation: sb-context-pulse 1.1s ease-in-out infinite;
+      }
+    }
+  </style>
+  <g id="sb-idle"/>
+  <g id="sb-full"/>
+  <g class="shell">
+    <rect x="11.8" y="2.4" width="8.4" height="3.2" rx="1.4" fill="#b3a2ff" stroke-width="1.9"/>
+    <rect x="6.2" y="5.4" width="19.6" height="23.6" rx="4" fill="#fffaf0"/>
+    <path d="M11 23.9 H21 M11 17.9 H21 M11 11.9 H21" stroke="#ece6fa" stroke-width="3.6"/>
+  </g>
+  <g class="bars" stroke-width="3.6">
+    <path class="b1" d="M11 23.9 H21" pathLength="100" stroke="#b9a8ff" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+    <path class="b2" d="M11 17.9 H21" pathLength="100" stroke="#83e8c5" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+    <path class="b3" d="M11 11.9 H21" pathLength="100" stroke="#ffd561" stroke-dasharray="100 101" stroke-dashoffset="66"/>
+  </g>
+  <g class="alert">
+    <path d="M11 11.9 H21" stroke="#ff7c8e" stroke-width="3.6"/>
+  </g>
+  <a class="switch to-full" href="#sb-full" aria-label="切换为高占用预警">
+    <rect width="32" height="32" fill="transparent" stroke="none"/>
+  </a>
+  <a class="switch to-idle" href="#sb-idle" aria-label="恢复默认容量">
+    <rect width="32" height="32" fill="transparent" stroke="none"/>
+  </a>
+</svg>

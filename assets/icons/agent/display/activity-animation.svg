@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" class="sb-pinwheel"
+     fill="none" stroke="#393359" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .sb-pinwheel .switch { display: none; cursor: pointer; }
+    .sb-pinwheel:root .to-spinning { display: inline; }
+    .sb-pinwheel:root #sb-spinning:target ~ .to-spinning { display: none; }
+    .sb-pinwheel:root #sb-spinning:target ~ .to-idle { display: inline; }
+    .sb-pinwheel .blades { transform-origin: 16px 15px; }
+    @keyframes sb-pinwheel-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .sb-pinwheel #sb-spinning:target ~ .blades,
+      .sb-pinwheel[data-spinning="true"] .blades,
+      .sb-pinwheel[data-active="true"] .blades,
+      .sb-pinwheel.spinning .blades,
+      [aria-pressed="true"] > .sb-pinwheel .blades {
+        animation: sb-pinwheel-spin var(--spin-speed, 1.8s) linear infinite;
+      }
+    }
+  </style>
+  <g id="sb-idle"/>
+  <g id="sb-spinning"/>
+  <g class="stem">
+    <path d="M16 16v13"/>
+  </g>
+  <g class="blades" stroke-width="1.95">
+    <path d="M16 15C8 14 6 9 13.9 2.7l5.8 4Z" fill="#b39df6"/>
+    <path d="M16 15c1-8 6-10 12.3-2.1l-4 5.8Z" fill="#ff9983"/>
+    <path d="M16 15c8 1 10 6 2.1 12.3l-5.8-4Z" fill="#ffdb74"/>
+    <path d="M16 15c-1 8-6 10-12.3 2.1l4-5.8Z" fill="#93e1d7"/>
+  </g>
+  <g class="hub">
+    <circle cx="16" cy="15" r="3.4" fill="#fffaf0" stroke-width="1.9"/>
+  </g>
+  <a class="switch to-spinning" href="#sb-spinning" aria-label="开始旋转风车">
+    <rect width="32" height="32" fill="transparent" stroke="none"/>
+  </a>
+  <a class="switch to-idle" href="#sb-idle" aria-label="停止旋转风车">
+    <rect width="32" height="32" fill="transparent" stroke="none"/>
+  </a>
+</svg>

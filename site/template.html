@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>手账图标库 · Scrapbook Icons</title>
+<style>
+:root{--ink:#332f50;--violet:#5752d4;--line:#e4deee;--shadow:#393586;--soft:#746d88;--paper:#fffcf6}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:radial-gradient(#ebe4d9 .95px,transparent 1px) 0 0/22px 22px,var(--paper);font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+body.embed{background:transparent}
+body.embed .wrap{width:100%;padding:16px 18px 28px}
+body.embed .hero-brand,body.embed footer{display:none}
+button,input,a,textarea{font:inherit;color:inherit}
+button,a{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{border:0;background:none;padding:0}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #7670fa;outline-offset:3px}
+img{display:block;object-fit:contain}
+h1,h2,p{margin:0}
+.wrap{width:min(1400px,94%);margin:0 auto;padding:40px 0 52px}
+header,header>div,nav,.actions,.action,.meta,footer,.bar,.install-row,.code-tabs{display:flex;align-items:center}
+header,.meta,.bar{justify-content:space-between;gap:14px}
+header>div{gap:13px;flex-wrap:wrap}
+.header-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+#mark{width:46px;transform:rotate(-5deg)}
+h1{position:relative;font-size:clamp(25px,2.8vw,34px);letter-spacing:.03em;line-height:1.35;isolation:isolate}
+h1 img{position:absolute;bottom:0;left:-4%;width:108%;height:22%;z-index:-1;object-fit:fill;transform:rotate(-2deg)}
+#total{align-self:flex-end;margin-bottom:4px;font-size:14px;color:var(--soft)}
+.install-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;background:#faf8ff;border:1.5px dashed #cbc3ea;border-radius:13px;font:13px/1.2 Consolas,monospace;color:#4a4387;white-space:nowrap}
+.install-pill:hover{border-color:var(--violet);background:#f1eeff}
+.install-pill span{color:var(--violet);font-weight:700}
+.search{position:relative;width:min(340px,36vw)}
+.search img,.search kbd{position:absolute;top:50%;transform:translateY(-50%);pointer-events:none}
+.search img{left:15px;width:19px;opacity:.65}
+.search kbd{right:13px;border:1px solid var(--line);border-radius:5px;color:var(--soft);padding:0 6px;background:#faf9ff}
+.search input{width:100%;padding:11px 40px 11px 44px;background:white;border:1.5px solid #dad4ef;border-radius:16px;box-shadow:0 3px #eae6ef}
+input:not(:placeholder-shown)+kbd{display:none}
+nav{gap:10px;flex-wrap:wrap;margin:26px 0 28px}
+#scenes{margin:-8px 0 24px;gap:4px 12px}
+#scenes button{padding:4px 10px;color:var(--soft);border-radius:10px;font-size:14px}
+#scenes [aria-pressed=true]{background:#ece8ff;color:#4940ad;font-weight:700}
+#filters img{display:inline-block;vertical-align:-5px;margin-right:6px;width:22px;height:22px}
+.pill,.action{padding:8px 16px;border:1px solid var(--line);border-radius:13px;font-weight:600;background:white;box-shadow:0 3px #e9e4f1}
+.pill[aria-pressed=true],.action.primary{color:white;border-color:var(--violet);background:var(--violet);box-shadow:0 3px var(--shadow)}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(336px,27vw,384px);gap:clamp(26px,3.1vw,48px);align-items:start}
+section+section{margin-top:30px}
+section h2{display:flex;align-items:center;gap:10px;margin-bottom:13px;font-size:17px}
+section h2 span{font-size:13px;font-weight:500;color:var(--soft)}
+section h2:after{content:"";flex:1;border-bottom:1px dashed #ddd6cc}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.tile{position:relative;display:grid;justify-items:center;align-content:center;gap:10px;min-width:0;padding:16px 6px 12px;background:#fff;border:1px solid #ebe6e2;border-radius:19px;box-shadow:0 3px #eee8e2;font-size:14px;font-weight:600}
+.tile span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tile img{width:100%;max-width:155px;height:72px}
+.tile[data-group="头像"] img{height:88px}
+.tile:is([data-group="模型标志"],[data-group="AI 编程工具"]) img{width:64px;height:64px}
+.tile[data-group="AI 编程工具"] span{white-space:normal;line-height:1.4;text-wrap:balance}
+@media(min-width:491px){.grid:has(.tile[data-group="AI 编程工具"]){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1280px){.grid:has(.tile[data-group="AI 编程工具"]){grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(min-width:1280px){.grid:has(.tile[data-group="模型标志"]){grid-template-columns:repeat(7,minmax(0,1fr))}}
+.tile[data-group="导航"] img{height:48px}
+.tile[data-path^="assets/icons/agent/"]{grid-template-columns:minmax(0,1fr);padding:17px 5px 14px}
+.tile[data-path^="assets/icons/agent/"] img{width:48px;height:48px}
+.tile[data-path^="assets/icons/agent/"] span{white-space:normal;line-height:1.4;text-wrap:balance}
+.tile[data-group="通用线标"] img{height:34px;width:34px}
+.tile[data-group="通用线标"]{padding-top:22px;font-size:13px}
+.tile[data-group="点缀"] img{height:50px;max-width:84%}
+.tile[data-group="纸胶带"] img{height:52px;max-width:80%;transform:rotate(-6deg)}
+.tile[aria-pressed=true]{border-color:var(--violet);background:#f1efff;box-shadow:inset 0 0 0 1px var(--violet),0 3px #bbb6f4}
+.tile[aria-pressed=true]:after{content:"✓";position:absolute;top:7px;right:8px;background:var(--violet);color:white;border-radius:50%;font-size:12px;width:18px;height:18px}
+#results{min-width:0}
+#inspector{position:sticky;top:24px;border:1px solid var(--line);padding:20px;background:#fff;border-radius:24px;box-shadow:0 4px #e8e1f2,0 8px 28px #564e9510;min-width:0}
+.art{position:relative;display:grid;place-items:center;border-radius:15px;min-height:188px;height:clamp(188px,24vh,252px);background:repeating-conic-gradient(#f2f0f9 0 25%,#faf9ff 0 50%) 0 0/24px 24px}
+#preview{position:absolute;width:87%;height:74%;max-width:300px}
+#inspector[data-agent=true] #preview{width:min(60%,134px);height:68%}
+#inspector.dark img{color-scheme:dark}
+#ringPreview{position:absolute;height:min(68%,134px);width:min(60%,134px);color:var(--violet)}
+#inspector.dark #ringPreview{color:#f4f4f7}
+.meter-controls{display:flex;gap:12px;align-items:center;margin-top:14px;font-size:14px;font-weight:600}
+.meter-controls label{display:flex;align-items:center;gap:2px;border:1px solid #dad4ef;border-radius:10px;padding:5px 8px;background:#faf9ff}
+.meter-controls label:focus-within{outline:2px solid var(--violet);outline-offset:1px}
+.meter-controls input[type=number]{width:62px;text-align:right;border:0;background:none;font-variant-numeric:tabular-nums;outline:none}
+.meter-controls input[type=range]{flex:1;min-width:45px;margin:0;accent-color:var(--violet);cursor:pointer}
+@media(prefers-reduced-motion:no-preference){
+  #ringSweep{transition:stroke-dashoffset .36s ease-out,opacity .24s ease-out}
+}
+.motion{position:relative;display:block;width:48px;height:48px;flex:none}
+.motion img{position:absolute;inset:0}
+.motion.theme img:last-child{opacity:0;transform:rotate(-55deg) scale(.45)}
+.motion.theme.on img:last-child{opacity:1;transform:none}
+.motion.theme.on img:first-child{opacity:0;transform:rotate(45deg) scale(.45)}
+.motion.side img:last-child{transform-origin:64.0625% 50%}
+.motion.side.on img:last-child{transform:scaleX(-1)}
+.motion.copy img:nth-child(2),.motion.copy img:nth-child(3){transform-origin:60.9375% 57.8125%}
+.motion.copy img:nth-child(3){opacity:0;transform:scale(.72) rotate(-10deg)}
+.motion.copy.on img:nth-child(3){opacity:1;transform:none}
+.motion.copy.on img:nth-child(2){opacity:0;transform:scale(.84)}
+.motion.speech img:nth-child(1){transform-origin:34.375% 50%}
+.motion.speech img:nth-child(2){transform-origin:62.5% 50%}
+.motion.speech img:nth-child(3){transform-origin:71.875% 50%}
+.motion.voice img:nth-child(2){transform-origin:50% 37.5%}
+.motion.voice img:nth-child(3){opacity:0;transform-origin:50% 35.625%}
+.motion.pinwheel img:nth-child(2){transform-origin:50% 46.875%}
+.motion.approval img:nth-child(1){transform-origin:50% 50%}
+.motion.retry img:nth-child(1){transform-origin:50% 50%}
+.motion.retry img:nth-child(2){transform-origin:45.3125% 49.6875%}
+.motion.notify img:nth-child(1),.motion.notify img:nth-child(2){transform-origin:47.5% 18.75%}
+.motion.notify img:nth-child(3){transform-origin:75.625% 25.625%}
+.motion.pin img{transform-origin:50% 50%}
+.motion.pin.on img:nth-child(1){transform:translate(-3.1%,3.75%) rotate(-14deg) scaleY(.76)}
+.motion.pin.on img:nth-child(2){transform:translate(-7.5%,9.4%) rotate(-14deg)}
+.motion.like img:nth-child(1){transform-origin:28.125% 68.75%}
+.motion.like img:nth-child(2){transform-origin:25% 21.875%;opacity:0;transform:scale(.35) rotate(-25deg)}
+.motion.like.on img:nth-child(1){transform:translateY(-2.5%) rotate(-6deg) scale(1.03)}
+.motion.like.on img:nth-child(2){opacity:1;transform:none}
+.motion.dislike img:nth-child(1){transform-origin:28.125% 31.25%}
+.motion.dislike img:nth-child(2){transform-origin:23.4375% 76.5625%;opacity:0;transform:scale(.45)}
+.motion.dislike.on img:nth-child(1){transform:translateY(2.5%) rotate(6deg) scale(1.03)}
+.motion.dislike.on img:nth-child(2){opacity:1;transform:none}
+.motion.saved img:nth-child(1){transform-origin:50% 50%}
+.motion.saved img:nth-child(2){transform-origin:79.6875% 20.3125%;opacity:0;transform:scale(.3) rotate(-25deg)}
+.motion.saved.on img:nth-child(2){opacity:1;transform:none}
+.motion.send img:nth-child(1){transform-origin:50% 50%}
+.motion.send img:nth-child(2){transform-origin:18.75% 65.625%}
+.motion.context img:nth-child(3){opacity:0}
+.motion.context.on img:nth-child(3){opacity:1}
+.motion.alarm img:nth-child(2),.motion.alarm img:nth-child(3){transform-origin:50% 54.375%}
+.motion.clap{aspect-ratio:90/95}
+.tile[data-group="主题贴纸"] .motion{width:auto;height:72px}
+.tile[data-group="主题贴纸"] .motion img{height:100%}
+.motion.clap img:nth-child(2){transform-origin:17.7778% 42.1053%}
+.motion.clap.on img:nth-child(2){transform:rotate(16.3deg)}
+.motion.play img{transform-origin:50% 50%}
+.motion.play img:nth-child(2){opacity:0;transform:scale(.6) rotate(-20deg)}
+.motion.play.on img:nth-child(2){opacity:1;transform:none}
+.motion.play.on img:nth-child(1){opacity:0;transform:scale(.6) rotate(20deg)}
+.motion.eye img:nth-child(2),.motion.eye img:nth-child(3){transform-origin:50% 50%}
+.motion.eye img:nth-child(3){opacity:0;transform:scale(.5)}
+.motion.eye.on img:nth-child(3){opacity:1;transform:none}
+.motion.eye.on img:nth-child(2){opacity:.28;transform:scale(.75)}
+.motion.power img:nth-child(2){opacity:0}
+.motion.power.on img:nth-child(2){opacity:1}
+.motion.power.on img:nth-child(1){opacity:0}
+@keyframes sb-heart-pop{0%{transform:scale(1)}30%{transform:scale(1.1)}55%{transform:scale(.93)}80%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes sb-plane-fly{0%,100%{transform:none}26%{transform:translate(-4.4%,4.4%) scale(.94)}62%{transform:translate(4.4%,-4.4%) scale(1.02)}}
+@keyframes sb-trails-flash{0%,100%{opacity:.85;transform:none}26%{opacity:.25;transform:translate(2.5%,-2.5%) scale(.7)}62%{opacity:1;transform:translate(-2.5%,2.5%) scale(1.12)}}
+@keyframes sb-context-pulse{0%,100%{opacity:1}50%{opacity:.48}}
+@keyframes sb-alarm-ears{0%,58%,100%{transform:none}8%,24%,40%{transform:translateY(-2.2%) rotate(7deg)}16%,32%,48%{transform:translateY(-2.2%) rotate(-7deg)}}
+@keyframes sb-alarm-clock{0%,58%,100%{transform:none}10%,26%,42%{transform:rotate(-4deg)}18%,34%,50%{transform:rotate(4deg)}}
+@keyframes sb-speech-speaker{0%,100%{transform:scale(1)}35%{transform:scale(1.045) rotate(-2deg)}70%{transform:scale(.99) rotate(.8deg)}}
+@keyframes sb-speech-wave{0%,100%{opacity:.22;transform:translateX(-4%) scale(.88)}42%{opacity:1;transform:translateX(1.1%) scale(1.03)}75%{opacity:.62;transform:none}}
+@keyframes sb-voice-mic{0%,100%{transform:scale(1)}45%{transform:translateY(-1.6%) scale(1.045)}}
+@keyframes sb-voice-pulse{0%,100%{opacity:.2;transform:scaleX(.92)}45%{opacity:1;transform:scaleX(1.04)}}
+@keyframes sb-pinwheel-spin{to{transform:rotate(360deg)}}
+@keyframes sb-hourglass-flip{0%,62%{transform:none}72%{transform:rotate(-10deg) scale(.86)}89%{transform:rotate(188deg) scale(.86)}97%,100%{transform:rotate(180deg) scale(1)}}
+@keyframes sb-sand-fall{0%{transform:translateY(-4.7%);opacity:0}10%{opacity:1}28%{transform:translateY(11.25%);opacity:0}31%{transform:translateY(-4.7%);opacity:0}41%{opacity:1}59%{transform:translateY(11.25%);opacity:0}62%,100%{transform:translateY(-4.7%);opacity:0}}
+@keyframes sb-retry-spin{from{transform:scale(.94) rotate(0deg)}to{transform:scale(.94) rotate(360deg)}}
+@keyframes sb-retry-star{0%,100%{transform:scale(.86);opacity:.78}50%{transform:scale(1.16);opacity:1}}
+@keyframes sb-bell-swing{0%,64%,100%{transform:rotate(0deg)}12%{transform:rotate(12deg)}24%{transform:rotate(-10deg)}36%{transform:rotate(7deg)}48%{transform:rotate(-4deg)}}
+@keyframes sb-clapper-swing{0%,66%,100%{transform:rotate(0deg)}16%{transform:rotate(15deg)}28%{transform:rotate(-13deg)}40%{transform:rotate(9deg)}52%{transform:rotate(-5deg)}}
+@keyframes sb-badge-pulse{0%,64%,100%{transform:scale(1)}20%,42%{transform:scale(1.16)}31%{transform:scale(.94)}}
+@media(prefers-reduced-motion:no-preference){
+  .motion.theme img{transition:transform .36s cubic-bezier(.25,.85,.35,1.18),opacity .22s ease}
+  .motion.side img:last-child{transition:transform .26s cubic-bezier(.3,.05,.2,1)}
+  .motion.copy img:nth-child(2),.motion.copy img:nth-child(3){transition:transform .32s cubic-bezier(.25,.85,.35,1.18),opacity .2s ease}
+  .motion.speech.on img:nth-child(1){animation:sb-speech-speaker 1.15s ease-in-out infinite}
+  .motion.speech.on img:nth-child(2){animation:sb-speech-wave 1.15s ease-in-out infinite}
+  .motion.speech.on img:nth-child(3){animation:sb-speech-wave 1.15s ease-in-out .25s infinite}
+  .motion.voice.on img:nth-child(2){animation:sb-voice-mic 1.1s ease-in-out infinite}
+  .motion.voice.on img:nth-child(3){animation:sb-voice-pulse 1.1s ease-in-out infinite}
+  .motion.pinwheel.on img:nth-child(2){animation:sb-pinwheel-spin 1.8s linear infinite}
+  .motion.approval.on img:nth-child(1){animation:sb-hourglass-flip 2.4s ease-in-out infinite}
+  .motion.approval.on img:nth-child(2){animation:sb-sand-fall 2.4s linear infinite}
+  .motion.retry.on img:nth-child(1){animation:sb-retry-spin 1.25s linear infinite}
+  .motion.retry.on img:nth-child(2){animation:sb-retry-star 1.25s ease-in-out infinite}
+  .motion.notify.on img:nth-child(1){animation:sb-clapper-swing 1.5s ease-in-out infinite}
+  .motion.notify.on img:nth-child(2){animation:sb-bell-swing 1.5s ease-in-out infinite}
+  .motion.notify.on img:nth-child(3){animation:sb-badge-pulse 1.5s ease-in-out infinite}
+  .motion.pin img{transition:transform .3s cubic-bezier(.22,1.15,.36,1)}
+  .motion.like img:nth-child(1),.motion.dislike img:nth-child(1){transition:transform .34s cubic-bezier(.22,1.35,.36,1)}
+  .motion.like img:nth-child(2),.motion.dislike img:nth-child(2),.motion.saved img:nth-child(2){transition:transform .34s cubic-bezier(.22,1.3,.36,1),opacity .2s ease}
+  .motion.saved.on img:nth-child(1){animation:sb-heart-pop .56s ease-out}
+  .motion.send.on img:nth-child(1){animation:sb-plane-fly 1.05s ease-in-out infinite}
+  .motion.send.on img:nth-child(2){animation:sb-trails-flash 1.05s ease-in-out infinite}
+  .motion.context img:nth-child(3){transition:opacity .24s ease}
+  .motion.context.on img:nth-child(3){animation:sb-context-pulse 1.1s ease-in-out infinite}
+  .motion.alarm.on img:nth-child(2){animation:sb-alarm-ears 1.4s ease-in-out infinite}
+  .motion.alarm.on img:nth-child(3){animation:sb-alarm-clock 1.4s ease-in-out infinite}
+  .motion.clap img:nth-child(2){transition:transform .22s cubic-bezier(.55,0,.82,1.25)}
+  .motion.play img{transition:transform .28s cubic-bezier(.25,.85,.35,1.18),opacity .18s ease}
+  .motion.eye img:nth-child(2),.motion.eye img:nth-child(3){transition:transform .26s cubic-bezier(.25,.85,.35,1.15),opacity .2s ease}
+  .motion.power img{transition:opacity .24s ease}
+}
+@media(prefers-reduced-motion:reduce){
+  .motion.voice.on img:nth-child(3){opacity:1}
+}
+.tile:has(.motion):before{content:"⇄";position:absolute;left:10px;top:5px;color:var(--violet);font-size:16px}
+#try{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;border-radius:15px}
+#try .motion{height:min(59%,132px);width:auto;aspect-ratio:1}
+#try img{width:100%;height:100%}
+#tryLabel{color:#5148b9;background:#eeeaff;padding:3px 12px;font-size:13px;font-weight:600;border-radius:15px}
+#try:hover #tryLabel{background:var(--violet);color:white}
+#swatches{display:flex;align-items:center;gap:6px;padding:9px 12px;border-radius:13px;margin-top:12px;border:1px solid var(--line)}
+#scales{display:flex;align-items:end;justify-content:space-between;flex:1;max-width:196px;gap:4px}
+#scales span{display:grid;justify-items:center;gap:3px;min-width:26px;font:12px/1.3 "Segoe UI",sans-serif;color:#625d79}
+#backdrop{margin-left:auto;display:flex;gap:7px;padding:5px 1px 5px 8px}
+#backdrop button{width:19px;height:19px;border:1px solid #a9a2bf;border-radius:50%;background:white}
+#backdrop #night{background:#252432}
+#backdrop button[aria-pressed=true]{outline:2px solid #8d81ff;outline-offset:2px}
+#backdrop button:focus-visible{box-shadow:0 0 0 5px #ffc04f}
+#inspector.dark #swatches,#inspector.dark .art{background:#252432;border-color:#252432}
+#inspector.dark #scales span{color:#e8e3ff}
+#inspector.dark #night{border-color:#eae6ff}
+#tape{position:absolute;top:-28px;left:20px;transform:rotate(-9deg);width:99px;pointer-events:none}
+.meta{margin-top:20px;font-weight:bold}
+.meta h2{font-size:21px;overflow-wrap:anywhere}
+#category{background:#efedff;border-radius:8px;white-space:nowrap;color:#5149b6;padding:3px 8px;font-size:13px}
+#path{font:12px/1.6 Consolas,monospace;color:#6b6281;margin:6px 0 14px;overflow-wrap:anywhere;user-select:all}
+.actions{gap:10px}
+.action{justify-content:center;flex:1;gap:6px;text-decoration:none;padding:10px 6px;font-size:14px}
+.action img{width:16px}
+.code-tabs{gap:6px;margin-top:10px}
+.code-tabs button{flex:1;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:#faf9ff;font-size:12px;font-weight:600;color:#5c548a}
+.code-tabs button:hover{border-color:#9b92ea;color:var(--violet);background:#f1eeff}
+#status{font-size:13px;color:#524bb2;min-height:22px;margin-top:8px}
+.bar{padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:#6358b5;font-weight:600}
+#source{width:100%;resize:vertical;border:1px solid #e9e6f5;border-radius:9px;margin:12px 0 0;padding:10px;background:#fbfaff;font:12px/1.5 Consolas,monospace}
+#credit{font-size:12px;color:var(--soft);margin-top:12px;line-height:1.5}
+#credit:empty{display:none}
+#empty{text-align:center;padding:50px 0;color:var(--soft);font-weight:500;grid-column:1/-1}
+#empty img{margin:0 auto 12px;width:88px}
+#empty button{margin-top:18px;color:var(--violet)}
+footer{margin-top:46px;gap:14px;color:var(--soft);font-size:12.5px;border-top:1px dashed #ded6c9;padding-top:18px;flex-wrap:wrap;justify-content:space-between}
+footer>div{display:flex;align-items:center;gap:10px}
+footer img{width:34px}
+footer .notice{max-width:760px;line-height:1.6}
+dialog{width:min(450px,94%);padding:32px 0 0;border:none;color:inherit;background:transparent;max-height:94dvh;overflow:auto}
+dialog::backdrop{background:#26233e66}
+dialog #inspector{position:relative;top:auto;box-shadow:none}
+#close{position:absolute;right:8px;top:8px;background:white;border-radius:50%;padding:8px;box-shadow:0 2px 8px #35314833}
+#close img{width:19px}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+@media(hover:hover){
+  .tile:hover,.pill:hover,.action:hover{border-color:#8179db;transform:translateY(-2px)}
+  .bar button:hover{text-decoration:underline}
+}
+@media(prefers-reduced-motion:no-preference){.tile,.action,.pill{transition:transform .15s,border-color .15s}}
+@media(max-width:1150px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:940px){main{display:block}.grid{grid-template-columns:repeat(5,minmax(0,1fr))}main #inspector{display:none}.tile[aria-pressed=true]:after{display:none}}
+@media(max-width:745px){
+  header{align-items:stretch;flex-flow:column;gap:16px}.header-right{justify-content:stretch}.search{width:100%}.wrap{width:92%;padding:24px 0 35px}
+  nav{gap:9px;margin:20px 0 24px}.pill{font-size:14px;padding:6px 11px;border-radius:11px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tile{font-size:13px}#mark{width:40px}
+}
+@media(max-width:490px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#total{margin-left:auto;font-size:12px}header>div{gap:8px}#swatches{padding:9px}}
+@media(max-height:690px){.art{height:145px;min-height:0}#inspector{top:12px}.meta{margin-top:16px}}
+@media(max-height:550px){#inspector{position:static}dialog #inspector{top:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="hero-brand"><img id="mark" alt="" data-art="featured-book"><h1>手账图标库<img alt="" data-art="marker"></h1><span id="total"></span></div>
+  <div class="header-right">
+    <button class="install-pill" id="copyInstall" title="点击复制 npm 安装命令">npm i <span>scrapbook-icons</span></button>
+    <label class="search"><img alt="" data-art="lucide-search"><input id="search" type="search" aria-label="搜索图标" placeholder="搜索名称、用途或文件名" autocomplete="off"><kbd>/</kbd></label>
+  </div>
+</header>
+<nav aria-label="分类" id="filters"></nav>
+<nav aria-label="助手使用场景" id="scenes" hidden></nav>
+<main>
+  <div id="results"></div>
+  <div id="empty" hidden><img alt="" data-art="whale"><p>没找到匹配的图标</p><button class="pill" id="reset">查看全部</button></div>
+  <aside id="inspector" aria-label="图标详情">
+    <div class="art">
+      <img id="preview" alt="">
+      <svg id="ringPreview" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3.6" aria-hidden="true" hidden="">
+        <circle cx="16" cy="16" r="13" stroke-opacity=".14"/>
+        <circle id="ringSweep" cx="16" cy="16" r="13" pathLength="100" transform="rotate(-90 16 16)" stroke-dasharray="100 101" stroke-linecap="round"/>
+      </svg>
+      <button id="try" hidden><span id="tryLabel"></span></button>
+      <img id="tape" alt="" data-art="lavender">
+    </div>
+    <div id="ringControls" class="meter-controls" hidden>
+      <span>进度</span>
+      <input id="ringSlider" type="range" min="0" max="100" step="0.1" aria-label="调节进度百分比">
+      <label><input id="ringNumber" type="number" min="0" max="100" step="0.1" inputmode="decimal" aria-label="输入进度百分比">%</label>
+    </div>
+    <div id="usageControls" class="meter-controls" hidden>
+      <span>占用</span>
+      <input id="usageSlider" type="range" min="0" max="100" step="1" aria-label="调节上下文占用百分比">
+      <label><input id="usageNumber" type="number" min="0" max="100" step="1" inputmode="numeric" aria-label="输入上下文占用百分比">%</label>
+    </div>
+    <div id="swatches" hidden>
+      <div id="scales" aria-label="实际像素尺寸"></div>
+      <div id="backdrop" role="group" aria-label="预览背景">
+        <button id="day" aria-label="浅色底" title="浅色底" aria-pressed="true"></button>
+        <button id="night" aria-label="深色底" title="深色底" aria-pressed="false"></button>
+      </div>
+    </div>
+    <div class="meta"><h2 id="name"></h2><span id="category"></span></div>
+    <p id="path"></p>
+    <div class="actions">
+      <button class="action primary" id="copy">复制 SVG</button>
+      <a class="action" id="download" download><img data-art="lucide-download" alt="">下载 SVG</a>
+    </div>
+    <div class="code-tabs" aria-label="快速复制代码">
+      <button id="copyReact" title="复制 React 组件引入代码">复制 React</button>
+      <button id="copyHtml" title="复制 HTML img 标签">复制 HTML</button>
+      <button id="copyPath" title="复制资源相对路径">复制路径</button>
+    </div>
+    <div id="status" role="status"></div>
+    <div class="bar">
+      <button id="toggle" aria-controls="source" aria-expanded="false">查看源码</button>
+      <span id="compHint"></span>
+    </div>
+    <textarea rows="6" aria-label="图标源码" id="source" spellcheck="false" readonly hidden></textarea>
+    <p id="credit"></p>
+    <button id="close" hidden aria-label="关闭预览"><img alt="" data-art="lucide-x"></button>
+  </aside>
+</main>
+<footer>
+  <div><img alt="" data-art="whale-wink"><strong>Scrapbook Icons · 可爱手账拼贴风图标库</strong></div>
+  <p class="notice">MIT 开源发布 · 通用线标源自 Lucide（ISC 许可）；角色形象设定参考 ZipZipPipe；模型标志、AI 编程工具与 MCP 图标均为非官方手账重绘版，对应商标归原品牌方所有。</p>
+</footer>
+</div>
+<dialog id="sheet" aria-labelledby="name"></dialog>
+<script id="catalog" type="application/json">[]</script>
+<script>
+if (new URLSearchParams(location.search).get('embed') === '1') document.body.classList.add('embed')
+const $ = id => document.getElementById(id)
+const catalog = JSON.parse($('catalog').textContent)
+const isAgent = icon => icon.path.startsWith('assets/icons/agent/')
+const isLogo = icon => icon.group === '模型标志' || icon.group === 'AI 编程工具'
+const groups = [...new Set(catalog.map(i => i.group))]
+const scenes = [...new Set(catalog.filter(isAgent).map(i => i.group))]
+const filters = ['全部','AI 助手',...groups.filter(group => !scenes.includes(group))]
+const compact = matchMedia('(max-width:940px)')
+const sheet = $('sheet')
+const inspector = $('inspector')
+const query = $('search')
+const uri = icon => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(icon.svg)
+const file = icon => icon.path.split('/').pop()
+const progressIcon = catalog.find(icon => file(icon) === 'progress-ring.svg')
+const progressSource = progressIcon.svg
+const slider = $('ringSlider'), number = $('ringNumber')
+let progress = Number(progressSource.match(/--progress:([\d.]+)/)[1])
+function setProgress(value, editing = false) {
+  if (!Number.isFinite(value)) return
+  progress = Math.round(Math.max(0, Math.min(100, value)) * 10) / 10
+  const offset = (1000 - Math.round(progress * 10)) / 10
+  slider.value = progress
+  slider.setAttribute('aria-valuetext', progress + '%')
+  if (!editing || value !== progress) number.value = progress
+  $('ringSweep').style.strokeDashoffset = offset
+  $('ringSweep').style.opacity = progress === 0 ? 0 : 1
+  progressIcon.svg = progressSource.replace(/--progress:[\d.]+/, '--progress:' + progress)
+    .replace(/stroke-dashoffset="[\d.]+"/, 'stroke-dashoffset="' + offset + '"')
+  const src = uri(progressIcon)
+  const tile = document.querySelector('.tile[data-path="' + progressIcon.path + '"] img')
+  if (tile) tile.src = src
+  if (selected === progressIcon) {
+    for (const img of scales) img.src = src
+    $('download').href = src
+    $('source').value = progressIcon.svg
+    $('status').textContent = ''
+  }
+}
+slider.oninput = () => setProgress(slider.valueAsNumber)
+number.oninput = () => setProgress(number.valueAsNumber, true)
+number.onblur = () => { number.value = progress }
+number.onkeydown = e => { if (e.key === 'Enter') number.blur() }
+
+const contextIcon = catalog.find(icon => file(icon) === 'context-window.svg')
+const contextSource = contextIcon ? contextIcon.svg : ''
+const usageSlider = $('usageSlider'), usageNumber = $('usageNumber')
+let usage = contextSource ? Number((contextSource.match(/--usage:([\d.]+)/) || [, 78])[1]) : 78
+function setUsage(value, editing = false) {
+  if (!contextIcon || !Number.isFinite(value)) return
+  usage = Math.round(Math.max(0, Math.min(100, value)))
+  usageSlider.value = usage
+  usageSlider.setAttribute('aria-valuetext', usage + '%')
+  if (!editing || value !== usage) usageNumber.value = usage
+  const o1 = Math.max(0, Math.min(100, 100 - usage * 3)).toFixed(1)
+  const o2 = Math.max(0, Math.min(100, 100 - (usage - 33.33) * 3)).toFixed(1)
+  const o3 = Math.max(0, Math.min(100, 100 - (usage - 66.66) * 3)).toFixed(1)
+  contextIcon.svg = contextSource
+    .replace(/--usage:[\d.]+/, '--usage:' + usage)
+    .replace(/(class="b1"[^>]*stroke-dashoffset=")[\d.]+/, '$1' + o1)
+    .replace(/(class="b2"[^>]*stroke-dashoffset=")[\d.]+/, '$1' + o2)
+    .replace(/(class="b3"[^>]*stroke-dashoffset=")[\d.]+/, '$1' + o3)
+  const state = motions.get(contextIcon.path)
+  if (state) {
+    state.layers = layers(contextIcon)
+    state.on = usage >= 85
+  }
+  const src = uri(contextIcon)
+  const tileMotion = document.querySelector('.tile[data-path="' + contextIcon.path + '"] .motion')
+  if (tileMotion && state) {
+    const imgs = tileMotion.querySelectorAll('img')
+    state.layers.forEach((l, i) => { if (imgs[i]) imgs[i].src = l })
+    tileMotion.classList.toggle('on', state.on)
+  }
+  if (selected === contextIcon) {
+    const tryMotion = $('try').querySelector('.motion')
+    if (tryMotion && state) {
+      const imgs = tryMotion.querySelectorAll('img')
+      state.layers.forEach((l, i) => { if (imgs[i]) imgs[i].src = l })
+      tryMotion.classList.toggle('on', state.on)
+    }
+    for (const img of scales) img.src = src + (usage >= 85 ? '#sb-full' : '')
+    $('download').href = src
+    $('source').value = contextIcon.svg
+    $('try').setAttribute('aria-pressed', usage >= 85)
+    $('tryLabel').textContent = state ? state.labels[Number(usage >= 85)] : ''
+    $('status').textContent = ''
+  }
+}
+usageSlider.oninput = () => setUsage(usageSlider.valueAsNumber)
+usageNumber.oninput = () => setUsage(usageNumber.valueAsNumber, true)
+usageNumber.onblur = () => { usageNumber.value = usage }
+usageNumber.onkeydown = e => { if (e.key === 'Enter') usageNumber.blur() }
+
+const motions = new Map([
+  ['assets/icons/agent/display/light-dark.svg', {kind:'theme', hash:'#sb-sun', aria:'显示太阳', labels:['点击切换为太阳','点击切换为月亮']}],
+  ['assets/icons/agent/display/sidebar.svg', {kind:'side', hash:'#sb-right', aria:'箭头向右', labels:['切换为右箭头','切换为左箭头']}],
+  ['assets/icons/agent/chat/copy-message.svg', {kind:'copy', hash:'#sb-copied', aria:'显示已复制', labels:['点击切换为已复制','点击切换为复制']}],
+  ['assets/icons/agent/display/speech-synthesis.svg', {kind:'speech', hash:'#sb-playing', aria:'正在播放声波', labels:['点击试播声波','点击停止播放']}],
+  ['assets/icons/agent/chat/voice-input.svg', {kind:'voice', hash:'#sb-recording', aria:'正在录音', labels:['点击模拟录音','点击停止录音']}],
+  ['assets/icons/agent/chat/retry-reply.svg', {kind:'retry', hash:'#sb-retrying', aria:'正在重新生成', labels:['点击模拟生成','点击停止生成']}],
+  ['assets/icons/agent/run/approval.svg', {kind:'approval', hash:'#sb-waiting', aria:'正在等待审批', labels:['点击模拟等待','点击停止等待']}],
+  ['assets/icons/agent/display/activity-animation.svg', {kind:'pinwheel', hash:'#sb-spinning', aria:'风车正在旋转', labels:['点击转动风车','点击停止转动']}],
+  ['assets/icons/agent/display/notifications.svg', {kind:'notify', hash:'#sb-ringing', aria:'铃铛正在响铃', labels:['点击试摇铃铛','点击停止摇铃']}],
+  ['assets/icons/agent/chat/pin-chat.svg', {kind:'pin', hash:'#sb-pinned', aria:'已置顶', labels:['点击模拟置顶','点击取消置顶']}],
+  ['assets/icons/agent/chat/like-message.svg', {kind:'like', hash:'#sb-liked', aria:'已点赞', labels:['点击点赞反馈','点击取消点赞']}],
+  ['assets/icons/agent/chat/dislike-message.svg', {kind:'dislike', hash:'#sb-disliked', aria:'已点踩', labels:['点击点踩反馈','点击取消点踩']}],
+  ['assets/icons/saved.svg', {kind:'saved', hash:'#sb-saved', aria:'已收藏', labels:['点击收藏心跳','点击取消收藏']}],
+  ['assets/icons/agent/chat/send-message.svg', {kind:'send', hash:'#sb-sending', aria:'正在发送', labels:['点击模拟发送','点击停止发送']}],
+  ['assets/icons/agent/run/context-window.svg', {kind:'context', hash:'#sb-full', aria:'上下文高占用预警', labels:['点击模拟高载预警','点击恢复默认容量']}],
+  ['assets/icons/agent/chat/schedule.svg', {kind:'alarm', hash:'#sb-alarm', aria:'闹钟响铃中', labels:['点击模拟响铃','点击停止响铃']}],
+  ['assets/icons/stickers/clapperboard.svg', {kind:'clap', hash:'#sb-clap', aria:'场记板打板', labels:['点击打板合拢','点击抬起场记板']}],
+  ['assets/icons/agent/display/play-pause.svg', {kind:'play', hash:'#sb-pause', aria:'切换暂停', labels:['点击切换为暂停','点击切换为播放']}],
+  ['assets/icons/agent/display/visibility.svg', {kind:'eye', hash:'#sb-hide', aria:'切换隐藏', labels:['点击切换为隐藏','点击切换为显示']}],
+  ['assets/icons/agent/display/power.svg', {kind:'power', hash:'#sb-off', aria:'切换关闭', labels:['点击切换为关闭','点击切换为开启']}]
+])
+function layers(icon) {
+  const root = new DOMParser().parseFromString(icon.svg, 'image/svg+xml').documentElement
+  const drawings = [...root.querySelectorAll('g[class]')]
+  return drawings.map(group => {
+    const layer = root.cloneNode(false)
+    layer.append(group)
+    return uri({svg:new XMLSerializer().serializeToString(layer)})
+  })
+}
+function artwork(icon) {
+  const state = motions.get(icon.path)
+  if (!state) {
+    const image = new Image()
+    image.alt = ''
+    image.src = uri(icon)
+    return image
+  }
+  const pair = document.createElement('span')
+  pair.className = 'motion ' + state.kind
+  pair.classList.toggle('on', !!state.on)
+  state.layers ??= layers(icon)
+  for (const src of state.layers) {
+    const image = new Image()
+    image.alt = ''
+    image.src = src
+    pair.append(image)
+  }
+  return pair
+}
+let selected, category = '全部'
+const inCollection = () => category === 'AI 助手' || scenes.includes(category)
+const scales = [16,20,24,32].map(size => {
+  const item = document.createElement('span')
+  const img = new Image(size,size)
+  img.alt = ''
+  item.append(img, String(size))
+  $('scales').append(item)
+  return img
+})
+function setBackdrop(dark) {
+  inspector.classList.toggle('dark', dark)
+  $('day').setAttribute('aria-pressed', !dark)
+  $('night').setAttribute('aria-pressed', dark)
+}
+$('day').onclick = () => setBackdrop(false)
+$('night').onclick = () => setBackdrop(true)
+
+for (const img of document.querySelectorAll('img[data-art]')) {
+  const hit = catalog.find(icon => file(icon) === img.dataset.art + '.svg')
+  if (hit) img.src = uri(hit)
+}
+
+function button(text, cls, act) {
+  const el = document.createElement('button')
+  el.className = cls
+  el.textContent = text
+  el.onclick = act
+  return el
+}
+function expand(open) {
+  $('source').hidden = !open
+  $('toggle').setAttribute('aria-expanded', open)
+  $('toggle').textContent = open ? '收起源码' : '查看源码'
+}
+function syncMotion(flip) {
+  const state = motions.get(selected.path)
+  if (flip) {
+    state.on = !state.on
+    if (selected === contextIcon) {
+      setUsage(state.on ? 95 : 78)
+      return
+    }
+  }
+  const on = !!state.on
+  for (const pair of document.querySelectorAll('.motion.' + state.kind)) pair.classList.toggle('on', on)
+  $('try').setAttribute('aria-pressed', on)
+  $('try').setAttribute('aria-label', state.aria)
+  $('tryLabel').textContent = state.labels[Number(on)]
+  for (const img of scales) img.src = uri(selected) + (on ? state.hash : '')
+}
+$('try').onclick = () => syncMotion(true)
+function select(icon, show = false) {
+  const changed = selected !== icon
+  selected = icon
+  for (const tile of document.querySelectorAll('.tile')) {
+    tile.setAttribute('aria-pressed', tile.dataset.path === icon.path)
+  }
+  $('download').href = uri(icon)
+  const motion = motions.get(icon.path)
+  const meter = icon === progressIcon
+  const isContext = icon === contextIcon
+  $('preview').hidden = !!motion || meter
+  $('ringPreview').toggleAttribute('hidden', !meter)
+  $('ringControls').hidden = !meter
+  $('usageControls').hidden = !isContext
+  $('try').hidden = !motion
+  if (changed) {
+    $('try').querySelector('.motion')?.remove()
+    if (motion) $('try').prepend(artwork(icon))
+    else if (!meter) $('preview').src = uri(icon)
+  }
+  inspector.dataset.agent = isAgent(icon)
+  $('swatches').hidden = !isAgent(icon) && icon.group !== '导航' && !isLogo(icon)
+  if ($('swatches').hidden) setBackdrop(false)
+  else if (meter) setProgress(progress)
+  else if (isContext) setUsage(usage)
+  else if (!motion) for (const img of scales) img.src = $('preview').src
+  $('download').download = file(icon)
+  $('name').textContent = icon.name
+  $('category').textContent = icon.group
+  $('path').textContent = icon.path
+  $('compHint').textContent = '<' + icon.componentName + ' />'
+  $('source').value = icon.svg
+  $('status').textContent = ''
+  $('credit').textContent = icon.terms.includes('Lucide') ? 'Lucide 1.53.0 · ISC 许可（源码已附许可说明）'
+    : file(icon) === 'mcp.svg' ? '参考 MCP 官方标志绘制 · 非官方手账版'
+    : isLogo(icon) ? '参考品牌标志绘制 · 非官方手账版，商标归原品牌所有'
+    : icon.group === '头像' || icon.path.startsWith('assets/brand/') ? '角色形象设定参考 ZipZipPipe' : ''
+  if (show && compact.matches) {
+    sheet.append(inspector)
+    $('close').hidden = false
+    sheet.showModal()
+    sheet.scrollTop = 0
+  }
+  if (motion) {
+    if (show && (changed || compact.matches)) $('try').getBoundingClientRect()
+    syncMotion(show)
+  }
+}
+function render() {
+  const keys = query.value.toLowerCase().split(/\s+/).filter(Boolean)
+  const matches = catalog.filter(icon => {
+    const text = [icon.id,icon.componentName,icon.name,icon.group,icon.path,icon.terms,isAgent(icon) ? 'AI 助手 智能体' : ''].join(' ').toLowerCase()
+    const include = category === '全部' || icon.group === category || (category === 'AI 助手' && isAgent(icon))
+    return include && keys.every(key => text.includes(key))
+  })
+  $('total').textContent = (matches.length === catalog.length ? '' : matches.length+' / ') + catalog.length + ' 个素材'
+  $('empty').hidden = !!matches.length
+  inspector.hidden = !matches.length
+  $('results').hidden = !matches.length
+  $('results').replaceChildren()
+  $('scenes').hidden = !inCollection()
+  for (const btn of $('filters').children) btn.setAttribute('aria-pressed', (inCollection() ? 'AI 助手' : category) === btn.dataset.group)
+  for (const btn of $('scenes').children) btn.setAttribute('aria-pressed', category === btn.dataset.group)
+  for (const group of groups) {
+    const icons = matches.filter(i => i.group === group)
+    if (!icons.length) continue
+    const section = document.createElement('section')
+    const title = document.createElement('h2')
+    title.textContent = group
+    const count = document.createElement('span')
+    count.textContent = icons.length
+    title.append(count)
+    const grid = document.createElement('div')
+    grid.className = 'grid'
+    for (const icon of icons) {
+      const tile = button('', 'tile', () => select(icon,true))
+      tile.dataset.group = group
+      tile.dataset.path = icon.path
+      tile.title = icon.name + ' · ' + file(icon)
+      const image = artwork(icon)
+      const label = document.createElement('span')
+      label.textContent = icon.name
+      tile.append(image,label)
+      grid.append(tile)
+    }
+    section.append(title,grid)
+    $('results').append(section)
+  }
+  if (matches.length) select(matches.includes(selected) ? selected : matches[0])
+}
+function addFilter(group, sub = false) {
+  const btn = button(sub && group === 'AI 助手' ? '全部场景' : group, sub ? '' : 'pill', () => {
+    category = group
+    const hash = group === '全部' ? '' : '#' + (group === 'AI 助手' ? 'agent' : encodeURIComponent(group))
+    history.replaceState(null, '', location.href.split('#')[0] + hash)
+    render()
+  })
+  btn.dataset.group = group
+  if (!sub && group === 'AI 助手') {
+    const mascot = new Image()
+    mascot.alt = ''
+    const subIcon = catalog.find(icon => file(icon) === 'subagent.svg')
+    if (subIcon) mascot.src = uri(subIcon)
+    btn.prepend(mascot)
+  }
+  $(sub ? 'scenes' : 'filters').append(btn)
+}
+for (const group of filters) addFilter(group)
+for (const group of ['AI 助手', ...scenes]) addFilter(group, true)
+function readLink() {
+  category = location.hash === '#agent' ? 'AI 助手' : groups.find(g => encodeURIComponent(g) === location.hash.slice(1)) || '全部'
+  render()
+}
+function buildSnippet(icon, mode) {
+  if (mode === 'svg') return icon.svg
+  if (mode === 'path') return icon.path
+  if (mode === 'html') {
+    const sz = icon.group === '主题贴纸' ? 'width="72" height="76"' : 'width="24" height="24"'
+    return '<img src="./' + icon.path + '" ' + sz + ' alt="' + icon.name + '">'
+  }
+  if (mode === 'react') {
+    const extra = icon === progressIcon ? ' progress={' + progress + '}'
+      : icon === contextIcon ? ' usage={' + usage + '}'
+      : motions.has(icon.path) ? ' active={false}'
+      : ''
+    return "import { " + icon.componentName + " } from 'scrapbook-icons/react'\n\n<" + icon.componentName + " size={24}" + extra + " />"
+  }
+  return icon.svg
+}
+async function copyText(value, okMsg) {
+  try {
+    await navigator.clipboard.writeText(value)
+    $('status').textContent = okMsg
+  } catch {
+    const source = $('source')
+    const hidden = source.hidden
+    source.value = value
+    expand(true)
+    source.focus({preventScroll:true})
+    source.select()
+    let ok = false
+    try { ok = document.execCommand('copy') } catch {}
+    source.value = selected.svg
+    if (ok) expand(!hidden)
+    $('status').textContent = ok ? okMsg : '已选中文本，请手动复制'
+  }
+}
+$('copy').onclick = () => copyText(buildSnippet(selected, 'svg'), '已复制 SVG 源码')
+$('copyReact').onclick = () => copyText(buildSnippet(selected, 'react'), '已复制 React 组件代码')
+$('copyHtml').onclick = () => copyText(buildSnippet(selected, 'html'), '已复制 HTML 标签')
+$('copyPath').onclick = () => copyText(buildSnippet(selected, 'path'), '已复制相对路径')
+$('copyInstall').onclick = async () => {
+  try { await navigator.clipboard.writeText('npm i scrapbook-icons') } catch {}
+  const btn = $('copyInstall')
+  const prev = btn.innerHTML
+  btn.textContent = '已复制 npm i scrapbook-icons ✓'
+  setTimeout(() => { btn.innerHTML = prev }, 1600)
+}
+$('toggle').onclick = () => expand($('source').hidden)
+$('close').onclick = () => sheet.close()
+sheet.onclose = () => {
+  document.querySelector('main').append(inspector)
+  $('close').hidden = true
+}
+sheet.onclick = e => { if (e.target === sheet) sheet.close() }
+compact.onchange = () => { if (sheet.open) sheet.close() }
+$('reset').onclick = () => { query.value = ''; $('filters').firstElementChild.click(); query.focus() }
+query.oninput = render
+window.onhashchange = readLink
+document.onkeydown = event => {
+  if (event.key === '/' && !sheet.open && !event.ctrlKey && !event.metaKey && !event.altKey
+      && !event.target.matches('input,textarea')) {
+    event.preventDefault()
+    query.focus()
+    query.select()
+  }
+}
+readLink()
+</script>
+</body>
+</html>
